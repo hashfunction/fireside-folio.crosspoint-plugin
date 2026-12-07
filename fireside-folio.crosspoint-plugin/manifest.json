@@ -1,0 +1,8 @@
+{
+  "name": "fireside-folio",
+  "title": "Fireside Folio",
+  "description": "Free public-domain books, comics and magazines, sized for the Xteink screen.",
+  "author": "Fireside Folio",
+  "version": "1.0.0",
+  "files": ["manifest.json", "device.json", "README.md", "DETAILS.md"]
+}

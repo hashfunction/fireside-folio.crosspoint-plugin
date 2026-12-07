@@ -1,0 +1,33 @@
+{
+  "title": "Fireside Folio",
+  "description": "Free public-domain books, comics and magazines, sized for the Xteink screen.",
+  "author": "Fireside Folio",
+  "version": "1.0.0",
+  "browse": {
+    "format": "json",
+    "url": "https://firesidefolio.com/opds/catalog/xteink/plugin?type=book&sort=recommended&page={page}&limit={limit}",
+    "items": "items",
+    "fields": {
+      "title": "title",
+      "author": "author",
+      "id": "id",
+      "url": "url",
+      "description": "description"
+    },
+    "page_size": 8,
+    "lists": [
+      { "title": "Books", "url": "https://firesidefolio.com/opds/catalog/xteink/plugin?type=book&sort=recommended&page={page}&limit={limit}" },
+      { "title": "Children's picture books", "url": "https://firesidefolio.com/opds/catalog/xteink/plugin?type=book&source=gdl&language=English&page={page}&limit={limit}" },
+      { "title": "Comics", "url": "https://firesidefolio.com/opds/catalog/xteink/plugin?type=comic&sort=recommended&page={page}&limit={limit}" },
+      { "title": "Magazines", "url": "https://firesidefolio.com/opds/catalog/xteink/plugin?type=magazine&sort=recommended&page={page}&limit={limit}" }
+    ],
+    "search": {
+      "url": "https://firesidefolio.com/opds/catalog/xteink/plugin?q={query}&page={page}&limit={limit}"
+    }
+  },
+  "download": {
+    "url": "{url}",
+    "dest_dir": "/Fireside Folio",
+    "filename": "{title}.epub"
+  }
+}
